@@ -53,6 +53,32 @@
 }
 
 /* ============================================
+   侧边栏用户框下方 - GitHub 链接
+   ============================================ */
+.github-link {
+  text-align: center;
+  margin: 2px 0 10px;
+}
+
+.github-link a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 18px;
+  font-size: 14px;
+  color: var(--text-color);
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  transition: all 0.2s ease;
+}
+
+.github-link a:hover {
+  color: #fff;
+  background: #333;
+  border-color: #333;
+}
+
+/* ============================================
    首页文章卡片 - 自定义样式
    ============================================ */
 
