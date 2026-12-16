@@ -56,13 +56,22 @@
    侧边栏用户框下方 - GitHub 链接
    ============================================ */
 .github-link {
-  text-align: center;
-  margin: 2px 0 10px;
+  margin: 5px 0;
 }
 
 .github-link a {
+  box-sizing: border-box;
+  display: block;
+  padding: 0 5px;
   font-size: 0.8125em;
-  text-decoration: none;
+  border-bottom: 0;
+  border-radius: 4px;
+  color: var(--link-color);
+}
+
+.github-link a:hover {
+  background: var(--body-bg-color);
+  color: var(--link-hover-color);
 }
 
 .github-link i {
