@@ -334,7 +334,7 @@ params:
   # Value before `||` delimiter is the target permalink, value after `||` delimiter is the name of Font Awesome icon.
   socials:
     social0: Gitee || https://gitee.com/wushuangke || fab fa-github
-    social1: Email || mailto:wushuangke@163.com || fa fa-envelope
+    social1: Email || mailto:wushuangke_stu@126.com || fa fa-envelope
     #Google: https://plus.google.com/yourname || fab fa-google
     #Twitter: https://twitter.com/yourname || fab fa-twitter
     #FB Page: https://www.facebook.com/yourname || fab fa-facebook
