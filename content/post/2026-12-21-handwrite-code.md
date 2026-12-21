@@ -1,7 +1,7 @@
 ---
 title: "手撕代码：缺失的第一个正数（LeetCode 41）"
 date: 2026-12-21
-draft: true
+draft: false
 tags: ["算法", "LeetCode", "数组", "原地哈希"]
 categories: ["手撕代码"]
 description: "手撕 LeetCode 41「缺失的第一个正数」：一道把「原地哈希 / 负数标记」用得出神入化的经典题，教你如何在 O(n) 时间、O(1) 空间内找到缺失的最小正整数。"

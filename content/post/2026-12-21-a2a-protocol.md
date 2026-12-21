@@ -1,7 +1,7 @@
 ---
 title: "一文读懂 A2A：让 AI Agent 学会「互相打电话」的协议"
 date: 2026-12-21
-draft: true
+draft: false
 tags: ["A2A", "Agent", "协议", "MCP"]
 categories: ["技术思考"]
 description: "A2A（Agent2Agent）协议是什么、解决了什么问题、核心概念有哪些，以及它和 MCP 到底是什么关系。用打电话、名片、工单这些生活化比喻，把 Agent 之间的协作协议一次讲清楚。"
